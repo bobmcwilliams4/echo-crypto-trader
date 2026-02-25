@@ -1,0 +1,17 @@
+name = "echo-crypto-trader"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[triggers]
+crons = ["*/2 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "echo-crypto-trader"
+database_id = "1f177564-a5bb-400a-9eb3-22eac7968dd6"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "e81b7a27c0024e4d88ef3da283312bb6"
